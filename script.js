@@ -1,18 +1,17 @@
-let preferencia
-do {
-    preferencia = Number(prompt("opte por uma opção: 1 - insira o produto \ 2 - lista de produtos \ 3 - sair"));
+let soma = 0;
+let quantidade = 0;
+let entrada;
 
-    switch (preferencia) {
-        case 1:
-            // o menu ainda está aparecendo
-            break;
-        case 2:
-            // o menu ainda está aparecendo
-            break;
-        case 3:
-            alert("O sistema foi encerrado");
-            break;
-        default:
-            alert("Opção inválida");
+do {
+    entrada = Number(prompt("Digite um número"));
+
+    if (!isNaN(entrada) && entrada !== 0) {
+        soma += entrada;
+        quantidade += 1;
     }
-} while (preferencia !== 3);
+
+} while (entrada !== 0);
+
+let media = soma / quantidade;
+
+alert(`Número de dígitos inseridos: ${quantidade};soma dos números: ${soma}; Média dos números: ${media}`);
