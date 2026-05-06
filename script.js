@@ -1,9 +1,10 @@
-let soma = 0;
+let numUm;
+let mensagem = "";
+numUm = Number(prompt("Peça um número e mostre a tabuada dele de 1 até 10"));
 
-for (let i = 1; i <= 10; i++) {
+for (let i = 1; i < 10; i++) {
 
-
-    soma = soma + 1;
-
-    alert(soma);
+    mensagem = `${mensagem} \n
+    ${i}  * ${numUm} = ${i * numUm}`;
+    alert(mensagem);
 }
