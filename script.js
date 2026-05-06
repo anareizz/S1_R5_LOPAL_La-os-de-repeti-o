@@ -1,10 +1,18 @@
-let numUm;
-let mensagem = "";
-numUm = Number(prompt("Peça um número e mostre a tabuada dele de 1 até 10"));
+let preferencia
+do {
+    preferencia = Number(prompt("opte por uma opção: 1 - insira o produto \ 2 - lista de produtos \ 3 - sair"));
 
-for (let i = 1; i < 10; i++) {
-
-    mensagem = `${mensagem} \n
-    ${i}  * ${numUm} = ${i * numUm}`;
-    alert(mensagem);
-}
+    switch (preferencia) {
+        case 1:
+            // o menu ainda está aparecendo
+            break;
+        case 2:
+            // o menu ainda está aparecendo
+            break;
+        case 3:
+            alert("O sistema foi encerrado");
+            break;
+        default:
+            alert("Opção inválida");
+    }
+} while (preferencia !== 3);
